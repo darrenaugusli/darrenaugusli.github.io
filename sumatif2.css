@@ -1,0 +1,66 @@
+body{
+  font-family: Arial;
+  background-color: #a4e0e0;
+}
+
+.container{
+  width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #a7fafa;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px gray;
+}
+
+.text{
+  width: 100%;
+  padding: 5px;
+  margin: 5px 0;
+}
+
+input{
+  margin-right: 5px;
+}
+
+
+.group{
+  margin-top: 10px;
+}
+
+.group label{
+  display: block;
+}
+
+.output{
+  margin-top: 20px;
+  padding: 10px;
+  background: #e6f7ff;
+  border-radius: 5px;
+}
+
+.tombol{
+  text-align: center;
+}
+
+.btn{
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.ok{
+  background-color: green;
+  color: white;
+}
+
+.clear{
+  background-color: red;
+  color: white;
+}
+
+.group label{
+  display: flex;
+  align-items: center;
+  margin: 5px 0;
+}
